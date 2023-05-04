@@ -15,6 +15,7 @@ more stuff:
 - better options for enum labels (add support for translations)
 - color picker (wanted?)
 - better/finish support for Tailwind layouts
+- Support translations (i18n) -- I personally find translation files tedious so I want to find a way to make this feel very easy and natural with Hot Glue
 
 
 What else do you want to see? Please open an ISSUE if you have anything you think would be valuable to be used in Hot Glue
